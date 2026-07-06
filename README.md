@@ -1,16 +1,29 @@
-## Hi there 👋
+# Santiago Vizcaíno - Senior .NET Developer
 
-<!--
-**jsantyvizcaino/jsantyvizcaino** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 **Senior .NET Developer** | Ecuador 🇪🇨 | Full-Stack Architecture | DevOps
 
-Here are some ideas to get you started:
+## Tech Stack
+- **Backend:** C#, .NET 9/10, Clean Architecture, DDD, CQRS/MediatR
+- **Frontend:** Angular, TypeScript, Material Design
+- **Infrastructure:** Docker, Coolify, Ansible, Hetzner VPS
+- **Databases:** MySQL, MongoDB, SQL Server
+- **DevOps & Tools:** GitHub Actions, CI/CD, MCP, Claude API
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+### 📌 McpCvAutomation
+MCP Server in .NET 9 for CV automation with RenderCV & OneDrive integration.
+
+### 📌 EShopping
+Microservices e-commerce platform with Ocelot API Gateway, Docker Compose, and Angular frontend.
+
+### 🏢 Professional Work (Under NDA)
+- **MediUp** - Energy sector multi-tenant SaaS (.NET 9, MySQL, Coolify)
+- **SICAM** - Calibration management (DDD, Clean Architecture)
+- **CERTILAB** - ISO 17025 lab accreditation SaaS
+- **Nexio** - Electronic invoicing platform (Modular Monolith, .NET 10)
+
+## Open to
+Remote opportunities in .NET, architecture, or DevOps. Based in Quito, Ecuador.
+
+📧 [jorge_santiagovizcaino@hotmail.com](mailto:jorge_santiagovizcaino@hotmail.com)
