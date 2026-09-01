@@ -1,7 +1,6 @@
 # Santiago Vizcaíno - Senior .NET Developer
 
-👨‍💻 **Senior .NET Developer** | Ecuador 🇪🇨 | Full-Stack Architecture | DevOps
-
+👨‍💻 **Senior .NET Developer** | Ecuador 🇪🇨 | Full-Stack Architecture 
 ## Tech Stack
 - **Backend:** C#, .NET 9/10, Clean Architecture, DDD, CQRS/MediatR
 - **Frontend:** Angular, TypeScript, Material Design
@@ -24,6 +23,6 @@ Microservices e-commerce platform with Ocelot API Gateway, Docker Compose, and A
 - **Nexio** - Electronic invoicing platform (Modular Monolith, .NET 10)
 
 ## Open to
-Remote opportunities in .NET, architecture, or DevOps. Based in Quito, Ecuador.
+Remote opportunities in .NET, architecture. Based in Quito, Ecuador.
 
 📧 [jorge_santiagovizcaino@hotmail.com](mailto:jorge_santiagovizcaino@hotmail.com)
